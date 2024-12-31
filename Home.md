@@ -1,5 +1,4 @@
 Welcome to the Research-Nebula wiki!
-To enhance the wiki for **Research Nebula**, here's a detailed and comprehensive update including more statistical and operational insights:
 
 ---
 
